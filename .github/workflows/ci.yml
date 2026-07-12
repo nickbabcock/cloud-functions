@@ -11,8 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
-    - uses: jdx/mise-action@v2
+    - uses: actions/checkout@v7
+    - uses: jdx/mise-action@v4
     - run: rustup target add wasm32-unknown-unknown
     - run: mise run build:wasm
     - name: npm ci, build, and test
