@@ -1,7 +1,10 @@
+[settings]
+lockfile = true
+
 [tools]
-"node" = { version = "22.18.0" }
-"ubi:rustwasm/wasm-bindgen" = { version = "0.2.100", extract_all = "true" }
-"ubi:WebAssembly/binaryen" = { version = "version_123", extract_all = "true", bin_path = "bin" }
+"node" = { version = "26.14.0" }
+"github:wasm-bindgen/wasm-bindgen" = { version = "0.2.130" }
+"github:WebAssembly/binaryen" = { version = "133", version_prefix = "version_" }
 
 [tasks."build:wasm"]
 run = [
